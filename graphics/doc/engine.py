@@ -304,6 +304,20 @@ elif THEME == "ep020":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep021 (Satoshi): blue-black night, warm gold-orange accent, red only for threats; backdrop: a faint
+# grid of blocks scrolling slowly left, one column of gold blocks that never changes.
+elif THEME == "ep021":
+    BG = (0x07 / 255, 0x0B / 255, 0x12 / 255)
+    AMBER = (0xF2 / 255, 0xA3 / 255, 0x3A / 255)
+    INK = (0xEC / 255, 0xEF / 255, 0xF4 / 255)
+    GREY = (0x8E / 255, 0x99 / 255, 0xA8 / 255)
+    DIM = (0x12 / 255, 0x19 / 255, 0x24 / 255)
+    RED = (0xE5 / 255, 0x48 / 255, 0x4A / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -1078,6 +1092,41 @@ def backdrop_doors(ctx, t):
         ctx.fill()
     ctx.restore()
 
+
+def backdrop_blocks(ctx, t):
+    """ep021 backdrop: a faint grid of blocks drifting left on the right side; new blocks light up briefly
+    at the right edge; one column of gold blocks stays put and never changes."""
+    ctx.save()
+    k, g, rows = 58, 14, 7
+    x0, y0 = W - 760, 230
+    shift = (t * 9.0) % (k + g)
+    for c in range(11):
+        x = x0 + c * (k + g) - shift
+        if x < x0 - k:
+            continue
+        for r in range(rows):
+            y = y0 + r * (k + g)
+            seed = (int((t * 9.0) // (k + g)) + c) * 7 + r * 3
+            a = 0.028 + 0.02 * ((seed % 5) / 4.0)
+            if c == 10:
+                a += 0.05 * max(0.0, math.sin((t * 9.0 % (k + g)) / (k + g) * math.pi))
+            ctx.set_source_rgba(INK[0], INK[1], INK[2], a)
+            ctx.set_line_width(1.2)
+            ctx.rectangle(x, y, k, k)
+            ctx.stroke()
+    gx = x0 + 2 * (k + g) + 20
+    br = 0.5 + 0.5 * math.sin(t * 0.6)
+    for r in range(rows):
+        y = y0 + r * (k + g)
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.05 + 0.025 * br)
+        ctx.rectangle(gx, y, k, k)
+        ctx.fill()
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.10)
+        ctx.set_line_width(1.4)
+        ctx.rectangle(gx, y, k, k)
+        ctx.stroke()
+    ctx.restore()
+
 def backdrop_keypad(ctx, t):
     """ep018 backdrop: a faint 3x4 keypad on the right, a dispenser slot whose light breathes, notes sliding out."""
     ctx.save()
@@ -1201,6 +1250,8 @@ def _render_frame(i):
         backdrop_coin(ctx, t)
     elif THEME == "ep020":
         backdrop_doors(ctx, t)
+    elif THEME == "ep021":
+        backdrop_blocks(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
