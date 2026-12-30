@@ -129,8 +129,8 @@ jobs:
         run: |
           gh release upload "$TAG" siphon_files_*.mp4 --repo "$GITHUB_REPOSITORY" --clobber
           if [ "${{ inputs.scale }}" = "2" ]; then
-            cp thumbnails/ep021/ep021_thumbnail_FINAL.jpg episodes/publish/020-* . || true
-            gh release upload "$TAG" ep021_thumbnail_FINAL.jpg 020-* --repo "$GITHUB_REPOSITORY" --clobber || true
+            cp thumbnails/ep021/ep021_thumbnail_FINAL.jpg episodes/publish/021-* . || true
+            gh release upload "$TAG" ep021_thumbnail_FINAL.jpg 021-* --repo "$GITHUB_REPOSITORY" --clobber || true
           fi
           for f in parts/*.mp4; do gh release delete-asset "$TAG" "$(basename $f)" --repo "$GITHUB_REPOSITORY" -y; done
         env:
