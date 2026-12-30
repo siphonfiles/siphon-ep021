@@ -14,6 +14,9 @@ OUTSIDE = {"a10_mansion_dark", "d2_ny_courthouse", "e1_storm_horizon", "e5_key_i
            "f5_empty_bench_park", "h11_fork_road", "k7_court_london_exterior", "k2b_newsstand_blank"}
 
 
+RECT_BLUR = {"h8_calendar_2027": [(1160, 350, 1725, 1010), (1160, 235, 1280, 285)]}  # wrong dates: applied by hand, sigma 24, feathered rectangle
+
+
 def blur(im, box):
     x0, y0, x1, y1 = box
     b = cv2.GaussianBlur(im, (0, 0), 14)

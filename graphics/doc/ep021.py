@@ -187,7 +187,7 @@ def build(tl):
     L("d6", IL("d6_police_desk", "in", statement="Reported to the police. Nobody came forward."), ST("So now the coins should be theirs.", A, v=3))
     L("d7", IL("d7_price_tag", "in", kicker="UNDER $10 PER ADDRESS · THEIR FILING", source="[S7]"))
     L("d8", IL("d8_lawyer_briefcase", "in", kicker="IAN COHEN · UNPAID, AGAINST IT", source="[S7]"), ST("A lawyer who owns bitcoin.", G_, v=0))
-    L("d9", ST("\u201cMere inactivity, no matter how long, is not abandonment.\u201d", I_, v=2), IL("d9_hourglass_dust", "in"))
+    L("d9", ST("\u201cMere inactivity, no matter how long, is not abandonment.\u201d", I_, v=1), IL("d9_hourglass_dust", "in"))
     L("d10", IL("d10_paused_clock", "in", kicker="JUNE · THE CASE IS PAUSED", source="[S7]"))
     L("d11", IL("d11_lights_coming_on", "in", statement="Then the blockchain answered for itself."), ST("\u201cLost\u201d addresses started moving coins.", A, v=1))
     L("d12", IL("d12_crossed_list", "in", kicker="JULY · 44 ADDRESSES DROPPED", source="[S7]"), ST("Their owners never lost anything.", G_, v=3))
