@@ -298,345 +298,345 @@
    "id": "k13",
    "kind": "vo",
    "start": 233.778,
-   "end": 237.596,
+   "end": 234.73,
    "text": "No one has."
   },
   {
    "id": "c4",
    "kind": "card",
-   "start": 237.946,
-   "end": 239.746,
+   "start": 235.08,
+   "end": 236.88,
    "text": "4 \u00b7 THE COURT"
   },
   {
    "id": "d1",
    "kind": "vo",
-   "start": 240.096,
-   "end": 243.097,
+   "start": 237.23,
+   "end": 240.231,
    "text": "If nobody claims the coins, can somebody else take them?"
   },
   {
    "id": "d2",
    "kind": "vo",
-   "start": 243.457,
-   "end": 247.154,
+   "start": 240.591,
+   "end": 244.287,
    "text": "In twenty twenty-six, someone tried. In a New York courtroom."
   },
   {
    "id": "d3",
    "kind": "vo",
-   "start": 247.514,
-   "end": 255.561,
+   "start": 244.647,
+   "end": 252.695,
    "text": "A plaintiff calling himself Noah Doe, with two small companies from Wyoming, asked a judge to give them more than thirty-nine thousand old Bitcoin addresses."
   },
   {
    "id": "d4",
    "kind": "vo",
-   "start": 255.921,
-   "end": 263.806,
+   "start": 253.055,
+   "end": 260.94,
    "text": "Inside those addresses: about three point seven million coins. Including, by Galaxy Research's count, the ones linked to Satoshi."
   },
   {
    "id": "d5",
    "kind": "vo",
-   "start": 264.166,
-   "end": 269.984,
+   "start": 261.3,
+   "end": 267.118,
    "text": "Their argument was New York's law on lost property. The same kind of law that covers a wallet left on a train."
   },
   {
    "id": "d6",
    "kind": "vo",
-   "start": 270.344,
-   "end": 276.43,
+   "start": 267.478,
+   "end": 273.564,
    "text": "They said they had found the coins, reported them to the police, and nobody had come forward. So now the coins should be theirs."
   },
   {
    "id": "d7",
    "kind": "vo",
-   "start": 276.79,
-   "end": 279.727,
+   "start": 273.924,
+   "end": 276.86,
    "text": "In their filing, they valued each address at under ten dollars."
   },
   {
    "id": "d8",
    "kind": "vo",
-   "start": 280.087,
-   "end": 285.129,
+   "start": 277.22,
+   "end": 282.262,
    "text": "A lawyer who owns bitcoin, Ian Cohen, stepped in, unpaid, to argue against it."
   },
   {
    "id": "d9",
    "kind": "vo",
-   "start": 285.489,
-   "end": 290.129,
+   "start": 282.622,
+   "end": 287.263,
    "text": "His point was simple. Mere inactivity, no matter how long, is not abandonment."
   },
   {
    "id": "d10",
    "kind": "vo",
-   "start": 290.489,
-   "end": 292.639,
+   "start": 287.623,
+   "end": 289.773,
    "text": "In June, the judge paused the case."
   },
   {
    "id": "d11",
    "kind": "vo",
-   "start": 292.999,
-   "end": 298.03,
+   "start": 290.133,
+   "end": 295.164,
    "text": "And then the blockchain answered for itself. Dozens of the so-called lost addresses started moving coins."
   },
   {
    "id": "d12",
    "kind": "vo",
-   "start": 298.39,
-   "end": 304.175,
+   "start": 295.524,
+   "end": 301.308,
    "text": "In July, the plaintiffs quietly dropped forty-four of them. Their owners had clearly never lost anything."
   },
   {
    "id": "d13",
    "kind": "vo",
-   "start": 304.535,
-   "end": 310.824,
+   "start": 301.668,
+   "end": 307.958,
    "text": "As far as public filings show, the case is still unresolved. And not one coin has changed hands because of it."
   },
   {
    "id": "c5",
    "kind": "card",
-   "start": 311.174,
-   "end": 312.974,
+   "start": 308.308,
+   "end": 310.108,
    "text": "5 \u00b7 THE CODE"
   },
   {
    "id": "e1",
    "kind": "vo",
-   "start": 313.324,
-   "end": 318.326,
+   "start": 310.458,
+   "end": 315.459,
    "text": "The court can't reach the coins. But there's a second threat. And this one doesn't need a judge."
   },
   {
    "id": "e2",
    "kind": "vo",
-   "start": 318.686,
-   "end": 322.901,
+   "start": 315.819,
+   "end": 320.034,
    "text": "Bitcoin is protected by a kind of maths that today's computers can't break."
   },
   {
    "id": "e3",
    "kind": "vo",
-   "start": 323.261,
-   "end": 326.971,
+   "start": 320.394,
+   "end": 324.105,
    "text": "A big enough quantum computer, in theory, one day, could."
   },
   {
    "id": "e4",
    "kind": "vo",
-   "start": 327.331,
-   "end": 333.11,
+   "start": 324.465,
+   "end": 330.244,
    "text": "And Satoshi's coins sit in the oldest kind of address. The kind that shows its public key to the whole world."
   },
   {
    "id": "e5",
    "kind": "vo",
-   "start": 333.47,
-   "end": 339.83,
+   "start": 330.604,
+   "end": 336.964,
    "text": "Nobody can break them today. But if that day ever comes, the biggest prize on the blockchain is sitting in plain sight."
   },
   {
    "id": "e6",
    "kind": "vo",
-   "start": 340.19,
-   "end": 345.252,
+   "start": 337.324,
+   "end": 342.386,
    "text": "So in June, the founder of Binance, Changpeng Zhao, floated an idea on a podcast."
   },
   {
    "id": "e7",
    "kind": "vo",
-   "start": 345.612,
-   "end": 355.801,
+   "start": 342.746,
+   "end": 352.935,
    "text": "Upgrade Bitcoin to resist quantum computers. Give everyone six to twelve months to move their coins. And if Satoshi's coins still don't move, the community could decide to freeze them."
   },
   {
    "id": "e8",
    "kind": "vo",
-   "start": 356.161,
-   "end": 360.081,
+   "start": 353.295,
+   "end": 357.215,
    "text": "He said it was not his decision. But the idea split the Bitcoin world."
   },
   {
    "id": "e9",
    "kind": "vo",
-   "start": 360.441,
-   "end": 368.781,
+   "start": 357.575,
+   "end": 365.915,
    "text": "For some, freezing anyone's coins breaks the one promise Bitcoin makes. For others, leaving fifty billion dollars to the first quantum thief is worse."
   },
   {
    "id": "e10",
    "kind": "vo",
-   "start": 369.141,
-   "end": 377.89,
+   "start": 366.275,
+   "end": 375.024,
    "text": "There is already a draft proposal, called BIP three six one, that would end the old signatures after a deadline. It's a draft. Nothing has been adopted."
   },
   {
    "id": "e11",
    "kind": "vo",
-   "start": 378.25,
-   "end": 386.993,
+   "start": 375.384,
+   "end": 384.127,
    "text": "And on the third of December, nine well-known Bitcoin developers made post-quantum signatures their top priority. With first drafts due by the end of January."
   },
   {
    "id": "e12",
    "kind": "vo",
-   "start": 387.353,
-   "end": 393.2,
+   "start": 384.487,
+   "end": 390.334,
    "text": "Whether any of it is adopted is up to the people who run Bitcoin. Not to them. And not to Satoshi."
   },
   {
    "id": "c6",
    "kind": "card",
-   "start": 393.55,
-   "end": 395.35,
+   "start": 390.684,
+   "end": 392.484,
    "text": "6 \u00b7 THE LAST MOVE"
   },
   {
    "id": "h1",
    "kind": "vo",
-   "start": 395.7,
-   "end": 397.879,
+   "start": 392.834,
+   "end": 395.013,
    "text": "Which brings us back to the fifth of December."
   },
   {
    "id": "h2",
    "kind": "vo",
-   "start": 398.239,
-   "end": 402.724,
+   "start": 395.373,
+   "end": 399.858,
    "text": "The coins that moved that morning were not Satoshi's. But they came from the same era."
   },
   {
    "id": "h3",
    "kind": "vo",
-   "start": 403.084,
-   "end": 410.994,
+   "start": 400.218,
+   "end": 408.128,
    "text": "Since the third of December, more than a hundred and thirty early fifty-coin rewards had moved. Most of them, the trackers said, from one early miner."
   },
   {
    "id": "h4",
    "kind": "vo",
-   "start": 411.354,
-   "end": 415.591,
+   "start": 408.488,
+   "end": 412.725,
    "text": "Someone from those first years still had the keys. Seventeen years later."
   },
   {
    "id": "h5",
    "kind": "vo",
-   "start": 415.951,
-   "end": 418.803,
+   "start": 413.085,
+   "end": 415.937,
    "text": "And that is what makes people wonder about the big pile."
   },
   {
    "id": "h6",
    "kind": "vo",
-   "start": 419.163,
-   "end": 427.882,
+   "start": 416.297,
+   "end": 425.016,
    "text": "On the twentieth of December, Adam Back wrote that he thinks Satoshi will move the coins. The idea that he's dead, or burned his keys, he called pure speculation."
   },
   {
    "id": "h7",
    "kind": "vo",
-   "start": 428.242,
-   "end": 431.448,
+   "start": 425.376,
+   "end": 428.582,
    "text": "A day later, he called his own prediction speculation too."
   },
   {
    "id": "h8",
    "kind": "vo",
-   "start": 431.808,
-   "end": 437.292,
+   "start": 428.942,
+   "end": 434.426,
    "text": "But he pointed to twenty twenty-seven, when a safer address type could arrive, as a kind of test."
   },
   {
    "id": "h9",
    "kind": "vo",
-   "start": 437.652,
-   "end": 440.643,
+   "start": 434.786,
+   "end": 437.776,
    "text": "If the coins are ever going to move, that may be the moment."
   },
   {
    "id": "h10",
    "kind": "vo",
-   "start": 441.003,
-   "end": 444.368,
+   "start": 438.136,
+   "end": 441.502,
    "text": "If they move, the world learns that someone still holds the keys."
   },
   {
    "id": "h11",
    "kind": "vo",
-   "start": 444.728,
-   "end": 449.694,
+   "start": 441.862,
+   "end": 446.828,
    "text": "If they don't, the question gets harder. Freeze them, or leave them to whoever breaks the lock first."
   },
   {
    "id": "c7a",
    "kind": "card",
-   "start": 450.044,
-   "end": 452.444,
+   "start": 447.178,
+   "end": 449.578,
    "text": "STATUS \u00b7 30 DECEMBER 2026"
   },
   {
    "id": "f1",
    "kind": "vo",
-   "start": 452.794,
-   "end": 459.389,
+   "start": 449.928,
+   "end": 456.523,
    "text": "So, as of the end of December. About one point one million bitcoin, linked to Satoshi by a pattern in the oldest blocks."
   },
   {
    "id": "f2",
    "kind": "vo",
-   "start": 459.749,
-   "end": 462.738,
+   "start": 456.883,
+   "end": 459.872,
    "text": "Untouched since twenty ten, according to the trackers."
   },
   {
    "id": "f3",
    "kind": "vo",
-   "start": 463.098,
-   "end": 468.174,
+   "start": 460.232,
+   "end": 465.308,
    "text": "One man who claimed them was ruled a fraud by a court. Every other person named has denied it."
   },
   {
    "id": "f4",
    "kind": "vo",
-   "start": 468.534,
-   "end": 473.372,
+   "start": 465.668,
+   "end": 470.506,
    "text": "A lawsuit that tried to take them has stalled. A plan to freeze them is still only a debate."
   },
   {
    "id": "f5",
    "kind": "vo",
-   "start": 473.732,
-   "end": 477.734,
+   "start": 470.866,
+   "end": 474.868,
    "text": "And the only person who can settle all of it has not said a word since twenty eleven."
   },
   {
    "id": "f6",
    "kind": "vo",
-   "start": 478.094,
-   "end": 482.058,
+   "start": 475.228,
+   "end": 479.192,
    "text": "Fifty billion dollars. In plain sight. And nobody can touch it."
   },
   {
    "id": "f7",
    "kind": "vo",
-   "start": 482.418,
-   "end": 486.571,
+   "start": 479.552,
+   "end": 483.705,
    "text": "This is Siphon Files. Every claim in this video is sourced in the description."
   },
   {
    "id": "c7",
    "kind": "card",
-   "start": 486.921,
-   "end": 489.921,
+   "start": 484.055,
+   "end": 487.055,
    "text": "SOURCES IN THE DESCRIPTION"
   }
  ],
- "total": 493.271
+ "total": 490.405
 }
